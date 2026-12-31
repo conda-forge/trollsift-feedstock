@@ -1,5 +1,5 @@
 {% set name = "trollsift" %}
-{% set version = "1.0.2" %}
+{% set version = "1.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 3d7e8572a28a3ae72cdaad4eef3efa0b5b3ca255dae84f324767bf256403858a
+  sha256: f1eb22bf79fb73d4b477a0d43ab80dfbc7140cc3c2c5e22229a7b46522a6b3ee
 
 build:
   number: 0
